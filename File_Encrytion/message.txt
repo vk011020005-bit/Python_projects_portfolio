@@ -1,0 +1,3 @@
+Hello Vinayak!
+Welcome to Python File Encryption Project.
+This is my first encryption program.
